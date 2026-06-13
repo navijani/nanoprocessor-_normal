@@ -1,0 +1,1 @@
+-wto "e2986bbb8fb343f796243f53ab1566fa" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "secureip" --snapshot "Add_Sub_4_bit_behav" "xil_defaultlib.Add_Sub_4_bit" -log "elaborate.log" 

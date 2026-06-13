@@ -1,0 +1,9 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Package Files/BusDefinitions.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Package Files/constants.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Source Files/Program ROM/Program_ROM.vhd" \
+"../../../../Nanoprocessor.srcs/sim_1/imports/Testbench Files/Program_ROM_TB.vhd" \
+
+# Do not sort compile order
+nosort

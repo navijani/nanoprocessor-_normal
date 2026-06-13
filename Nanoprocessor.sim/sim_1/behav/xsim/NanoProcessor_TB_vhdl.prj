@@ -1,0 +1,31 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Package Files/BusDefinitions.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Source Files/Add_Subtract Unit/Add_Sub_4.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Source Files/Adress Selector/Address_Selector.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Building Blocks/Decoder_2_to_4.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Building Blocks/Decoder_3_to_8.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Building Blocks/FA.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Building Blocks/HA.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Package Files/constants.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Source Files/Instruction Deocoder/Instruction_Decoder.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Source Files/Lookup Table/LUT_16_7.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Source Files/Load Selector/Load_Selector.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Building Blocks/Mux_2way_3bit.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Building Blocks/Mux_2way_4bit.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Building Blocks/Mux_8way_4bit.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Source Files/Top File/NanoProcessor.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Source Files/PC Adder/PC_Adder.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Source Files/Program Counter/Program_Counter.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Source Files/Program ROM/Program_ROM.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Building Blocks/RCA_3.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Building Blocks/RCA_4.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Building Blocks/Reg.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Source Files/Register Data Multiplexer/RegisterData_Multiplexer.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Source Files/Register Bank/Register_Bank.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Source Files/Slow Clock/Slow_Clk.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Building Blocks/reg_3bit.vhd" \
+"../../../../Nanoprocessor.srcs/sim_1/imports/Testbench Files/NanoProcessor_TB.vhd" \
+
+# Do not sort compile order
+nosort

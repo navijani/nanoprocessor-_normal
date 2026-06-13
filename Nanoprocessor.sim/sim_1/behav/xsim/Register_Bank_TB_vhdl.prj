@@ -1,0 +1,11 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Package Files/BusDefinitions.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Building Blocks/Decoder_2_to_4.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Building Blocks/Decoder_3_to_8.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Building Blocks/Reg.vhd" \
+"../../../../Nanoprocessor.srcs/sources_1/imports/Nanoprocessor/Source Files/Register Bank/Register_Bank.vhd" \
+"../../../../Nanoprocessor.srcs/sim_1/imports/Testbench Files/Register_Bank_TB.vhd" \
+
+# Do not sort compile order
+nosort

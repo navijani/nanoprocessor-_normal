@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="synth_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1778252933">
+  <File Type="PA-TCL" Name="NanoProcessor.tcl"/>
+  <File Type="RDS-PROPCONSTRS" Name="NanoProcessor_drc_synth.rpt"/>
+  <File Type="REPORTS-TCL" Name="NanoProcessor_reports.tcl"/>
+  <File Type="RDS-RDS" Name="NanoProcessor.vds"/>
+  <File Type="RDS-UTIL" Name="NanoProcessor_utilization_synth.rpt"/>
+  <File Type="RDS-UTIL-PB" Name="NanoProcessor_utilization_synth.pb"/>
+  <File Type="RDS-DCP" Name="NanoProcessor.dcp"/>
+  <File Type="VDS-TIMINGSUMMARY" Name="NanoProcessor_timing_summary_synth.rpt"/>
+  <File Type="VDS-TIMING-PB" Name="NanoProcessor_timing_summary_synth.pb"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Package Files/BusDefinitions.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Package Files/BusDefinitions.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Source Files/Add_Subtract Unit/Add_Sub_4.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Source Files/Add_Subtract Unit/Add_Sub_4.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Source Files/Adress Selector/Address_Selector.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Source Files/Adress Selector/Address_Selector.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Building Blocks/Decoder_2_to_4.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Building Blocks/Decoder_2_to_4.vhd"/>
+        <Attr Name="ImportTime" Val="1777379230"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Building Blocks/Decoder_3_to_8.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Building Blocks/Decoder_3_to_8.vhd"/>
+        <Attr Name="ImportTime" Val="1777379230"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Building Blocks/FA.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Building Blocks/FA.vhd"/>
+        <Attr Name="ImportTime" Val="1777379230"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Building Blocks/HA.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Building Blocks/HA.vhd"/>
+        <Attr Name="ImportTime" Val="1777379230"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Package Files/constants.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Package Files/constants.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Source Files/Instruction Deocoder/Instruction_Decoder.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Source Files/Instruction Deocoder/Instruction_Decoder.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Source Files/Lookup Table/LUT_16_7.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Source Files/Lookup Table/LUT_16_7.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Source Files/Load Selector/Load_Selector.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Source Files/Load Selector/Load_Selector.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Building Blocks/Mux_2way_3bit.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Building Blocks/Mux_2way_3bit.vhd"/>
+        <Attr Name="ImportTime" Val="1777379230"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Building Blocks/Mux_2way_4bit.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Building Blocks/Mux_2way_4bit.vhd"/>
+        <Attr Name="ImportTime" Val="1777379230"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Building Blocks/Mux_8way_4bit.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Building Blocks/Mux_8way_4bit.vhd"/>
+        <Attr Name="ImportTime" Val="1777379230"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Source Files/PC Adder/PC_Adder.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Source Files/PC Adder/PC_Adder.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Source Files/Program Counter/Program_Counter.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Source Files/Program Counter/Program_Counter.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Source Files/Program ROM/Program_ROM.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Source Files/Program ROM/Program_ROM.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Building Blocks/RCA_3.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Building Blocks/RCA_3.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Building Blocks/RCA_4.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Building Blocks/RCA_4.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Building Blocks/Reg.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Building Blocks/Reg.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Source Files/Register Data Multiplexer/RegisterData_Multiplexer.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Source Files/Register Data Multiplexer/RegisterData_Multiplexer.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Source Files/Register Bank/Register_Bank.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Source Files/Register Bank/Register_Bank.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Source Files/Slow Clock/Slow_Clk.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Source Files/Slow Clock/Slow_Clk.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Building Blocks/reg_3bit.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Building Blocks/reg_3bit.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Source Files/Top File/NanoProcessor.vhd">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Source Files/Top File/NanoProcessor.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/imports/Nanoprocessor/Package Files/adders.vhd">
+      <FileInfo>
+        <Attr Name="AutoDisabled" Val="1"/>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Package Files/adders.vhd"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="NanoProcessor"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PSRCDIR/constrs_1/imports/Constraint File/Nanoprocessor_Const.xdc">
+      <FileInfo>
+        <Attr Name="ImportPath" Val="$PPRDIR/lab 11/VHDL-4bit-NanoProcessor-FPGA-main/VHDL-4bit-NanoProcessor-FPGA-main/Nanoprocessor/Constraint File/Nanoprocessor_Const.xdc"/>
+        <Attr Name="ImportTime" Val="1777379231"/>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2018"/>
+    <Step Id="synth_design"/>
+  </Strategy>
+</GenRun>
